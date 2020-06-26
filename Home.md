@@ -38,3 +38,6 @@ Set Program Interface Language
 
 
 # Screenshots
+
+
+# _If you find problems and suggestions in use, please tell me how it appears through the issues menu above, and I will fix these problems, thank you!_
